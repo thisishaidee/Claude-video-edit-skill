@@ -1,25 +1,39 @@
 ---
 name: video-edit-by-creator
-description: Edit raw footage in the style of a named creator (Romeo, Joshua, Riri, Benson) or learn a new creator's style from reference videos. Use when the user gives raw video or a repo of footage and asks for an edit "like <creator>", or sends reference videos to add a style.
+description: Edit raw footage for AI agents. Talking-head videos use the standalone Joshua talking-head style. Other videos are built by mixing techniques from the reference library, not by copying one creator.
 ---
 
-# Video edit by creator
+# Video editing skill
 
-## Editing raw footage
-1. Read the repo / footage folder. List clips, durations, fps, resolution (`ffprobe`).
-2. Ask which style (or read it from the request). Open `styles/<creator>.md`. If none given, propose one by content type.
-3. Read `core/workflow.md` (timing in frames, build order) and `core/transitions.md` (how each transition is built).
-4. Build the edit with the tools the repo uses. Apply CONFIRMED rules strictly. Treat TENTATIVE rules as defaults and say so in the reply. Where a style file lists variants (e.g. Joshua's two caption styles), ask the user which to use.
-5. Match the source fps and resolution; reference videos vary (24/30/60 fps, 3:2, 4:3, 16:9). Never retime footage to fit.
-6. Check the result with `scripts/make_strips.py` around every cut and transition before delivering.
+## 1. Pick the path by video type
+- **Talking-head video** -> follow `styles/joshua-talking-head.md` as a complete style. Do NOT mix in techniques from other creators.
+- **Anything else** (explainers, promos, screen walkthroughs, graphic-heavy edits) -> build from `techniques/` using the blending rules below.
 
-## Adding a new creator or more videos
-1. Run `scripts/detect_cuts.py` on each reference video; save to `data/`.
-2. Run `scripts/make_strips.py` (0.1 s frames, 3 s windows) around: the first cut, a typical cut, every distinct transition, every cluster of detected cuts, and the ending. Review frames around changes, not every frame.
-3. Update the style file. A rule is CONFIRMED if seen 3+ times or in 2+ videos; otherwise TENTATIVE. If a new video contradicts a rule, record both as variants instead of overwriting.
-4. List what was NOT reviewed at the bottom of the file.
+## 2. House style
+`styles/house-style.md` is the user's own look. It is not defined yet. Until it is, ask the user for the colours and fonts of the video, or use plain defaults (hard cuts, small lowercase subtitles) and say they are provisional. When it exists, it overrides borrowed colours, fonts and timing.
+
+## 3. Blending rules (non-talking-head videos)
+- Pick 2-4 techniques that fit the moments in the footage, from at least two different references.
+- Adapt each one to the house style: change colour, font, timing and layout so it does not look lifted.
+- Never reproduce one creator's whole combination. Combinations to avoid:
+  - Romeo: big/small word pairs + shrinking or sliding cards + brand-colour flat backgrounds + headline beside a phone mockup.
+  - Riri: hard cuts only + lowercase bottom subtitles + brand-colour full-frame inserts + corner watermark.
+  - Benson: word-by-word lowercase subtitles + light-leak flash between inserts and the presenter + cartoon/meme/website inserts.
+- Use an effect transition only to mark a change of scene or idea; hard cut otherwise.
+- Text is its own layer, timed to speech, not to cuts.
+
+## 4. Technical
+- Read the footage folder; list clips, duration, fps, resolution with `ffprobe`. Reference videos vary (24/30/60 fps, 3:2, 4:3, 16:9), so match the source and never retime footage to fit.
+- Apply CONFIRMED rules as given. Treat TENTATIVE rules as defaults and mention which were used.
+- Check the result with `scripts/make_strips.py` around every cut and transition before delivering.
+
+## 5. Adding a creator or more videos
+1. Run `scripts/detect_cuts.py`; save to `data/`.
+2. Run `scripts/make_strips.py` (0.1 s frames, 3 s windows) around the first cut, a typical cut, every distinct transition, every cluster of detected cuts and the ending. Review frames around changes, not every frame.
+3. Record findings in `references/<creator>.md`. CONFIRMED = seen 3+ times or in 2+ videos; otherwise TENTATIVE. If a new video contradicts a rule, record both as variants.
+4. Move reusable techniques into `techniques/`. List what was NOT reviewed.
 
 ## Limits
-- Audio is measured, not heard. All references have a continuous audio bed (no digital silence), so silence detection says nothing. Sound design and music timing are unknown until beat/energy analysis is added.
-- Detector output needs checking by eye: clusters of 3+ cuts within 0.5 s are usually transition effects or shaky footage; `soft_or_motion_bursts_s` is noisy on caption-heavy videos.
+- Audio is measured, not heard. All references have a continuous audio bed, so silence detection says nothing. Music and sound-effect timing are unknown.
+- Detector output needs checking by eye: 3+ cuts within 0.5 s are usually a transition effect or shaky footage; `soft_or_motion_bursts_s` is noisy on caption-heavy videos.
 - Each creator has 2-3 reference videos; most rules are still TENTATIVE.

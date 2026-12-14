@@ -1,11 +1,12 @@
 # Claude-video-edit-skill
 
-A skill for editing raw video in the style of specific creators.
+A skill for AI agents that edit raw video.
 
-- `SKILL.md` - entry point (workflow, how to pick a style)
-- `core/` - shared workflow and the transition catalogue (with measured durations)
-- `styles/` - one file per creator; every rule is tagged CONFIRMED or TENTATIVE
+- `SKILL.md` - entry point: which path to use and the blending rules
+- `styles/joshua-talking-head.md` - standalone style for talking-head videos (not mixed with others)
+- `styles/house-style.md` - the user's own style (not defined yet)
+- `techniques/` - reusable techniques taken from the reference creators, to be mixed
+- `references/` - analysis of each reference creator's videos (Romeo, Riri, Benson)
+- `core/` - workflow notes
 - `scripts/` - analysis tools (cut detection, 0.1 s contact strips, audio check)
 - `data/` - raw cut-detection output per reference video
-
-Reference videos so far: Romeo, Joshua, Riri, Benson (one video each).
