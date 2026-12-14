@@ -1,35 +1,36 @@
 # Romeo style
-Reference: Monica promo (120 s) | 24 fps, 1920x1080 | 34.5 cuts/min | median shot 0.9 s, mean 1.7 s
+References: video 1 Monica promo (120 s, 24 fps, 1920x1080) and video 2 creator/app explainer (170.9 s, 30 fps, 1920x1080).
+Tag rule: CONFIRMED = seen 3+ times or in 2+ videos; TENTATIVE = seen once.
 
 ## Structure
-- Presenter talking head (street, market, shops) interleaved with cream graphic scenes and B-roll. [CONFIRMED]
-- Story beat told in B&W with scanlines under a flat red title card. [TENTATIVE: once]
-- Product walkthrough: gradient background, step badge + headline left, phone mockup right, zoomed callout card bottom-left. [CONFIRMED: ~35 s of the video]
+- Presenter or photo/clip cards, cream or flat-colour graphic scenes, B-roll. Product walkthrough segment in both videos: big headline text beside a phone mockup. [CONFIRMED: 2 videos]
+- Story beat in B&W with scanlines under a flat red title card (video 1 only). [TENTATIVE]
 
 ## Cutting rhythm
-- Montage bursts: hard cuts every ~0.3 s (7 frames) while one text phrase continues across the cuts (5.9-7.1 s). [CONFIRMED]
-- Graphic scenes hold 0.5-1.5 s. Talking head holds 1-3 s.
+- Video 1: montage bursts of hard cuts every ~0.3 s (7 frames at 24 fps) while one text phrase runs across the cuts (5.9-7.1 s). [CONFIRMED in video 1; not checked in video 2]
+- Video 2 detection flags 62.5 cuts/min and median shot 0.67 s. This is probably inflated by animated overlays and screen-recording motion; only 0-3 s and 60-63 s were checked by eye. [UNVERIFIED]
 
 ## Transitions
-- Shrink-to-card is the signature: clip shrinks to a rounded card, next clip swaps inside, card expands. [CONFIRMED: 6+ instances]
-- Object-led circular reveal from a coin. [TENTATIVE: once]
-- Hard cuts elsewhere, no dissolves seen.
+- Video 1: shrink-to-card (clip shrinks to a rounded card, next clip swaps inside, card expands), 6+ instances. [CONFIRMED in video 1]
+- Video 2: media shown as rounded portrait cards that slide sideways with horizontal motion blur, ~0.2 s (0.5-0.7 s, 1.6-1.8 s). [TENTATIVE: 2 instances, one video]
+- Both videos: no dissolves, hard swaps inside cards.
 
 ## Text
-- Text builds on in 0.1-0.3 s (letters/word typed). Key word huge, bold grotesque, red; connector words small, white (on footage) or red (on cream). [CONFIRMED]
-- Green replaces red for Nigeria / Monica-brand moments. [CONFIRMED: 4+]
-- Text layer is independent of cuts.
-- Small caption in a corner for jokes/asides (e.g. 10.5 s, 19.5 s). [TENTATIVE]
+- Pairing of a SMALL connector word with a LARGE key word: video 1 ("to" + Hand, "Moni doesn't" + Rest), video 2 ("tap on" + USDC, "pick" + Solana, "send them my" + Address). [CONFIRMED: 2 videos]
+- Words fade up in 0.1-0.2 s (pale ghost, then solid). Text runs on its own layer, independent of cuts. [CONFIRMED: 2 videos]
+- Colour follows the project: red + green on cream (video 1); indigo on lavender, white on solid indigo (video 2). [CONFIRMED: 2 videos]
+- Small corner caption for asides (video 1). [TENTATIVE]
 
-## Graphics
-- Flat icons (cowrie, manilla, notes, coins) drop in with a bounce or motion-blur trail, 0.2-0.3 s.
-- Maps with a dotted red route drawn while the object travels along it.
+## Graphics and screens
+- Phone mockup of a screen recording with a circular tap ripple at each tap (video 2, 4+ taps at 60.4-62.9 s). [CONFIRMED]
+- Flat icons drop in with a bounce or motion-blur trail, 0.2-0.3 s (video 1). Maps with a dotted route drawn while the object travels (video 1). [TENTATIVE]
+- Photo portraits and a world map with labelled city lines (video 2, 0-3 s). [TENTATIVE]
 
-## Colour
-- Cream (#F0EFE9-ish) base, red emphasis, green for brand; B&W for flashback; near-black end card with green glow.
+## Format
+- Frame rate and duration vary between videos (24 vs 30 fps). Match the source.
 
 ## Audio
-- Continuous audio bed, no silent gaps (measured). Music/SFX timing not analysed.
+- Continuous bed, no silence (measured, video 1). Music/SFX timing not analysed.
 
 ## NOT reviewed at 0.1 s
-Joke/overlay beats at 10-12 s and 39-45 s, the app walkthrough internals, the ending (reviewed only at 0.5 s).
+Video 1: 10-12 s and 39-45 s beats, ending. Video 2: everything except 0-3 s and 60-63 s (the 83.3 s cluster was not viewed).

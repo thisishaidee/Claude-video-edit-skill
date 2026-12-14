@@ -1,27 +1,29 @@
 # Joshua style
-Reference: crypto/fiat explainer (82.7 s) | 30 fps, 1620x1080 (3:2) | 16 cuts/min | median shot 2.9 s
+References: video 1 crypto/fiat explainer (82.7 s, 30 fps, 1620x1080) and video 2 sit-down talk (151 s, 30 fps, 1280x720).
+Tag rule: CONFIRMED = seen 3+ times or in 2+ videos; TENTATIVE = seen once.
 
 ## Structure
-- Single talking head, face centred, beanie, dark hoodie; explainer segments where the speaker becomes a rounded card on the right of a light-grey canvas with a graphic on the left. [CONFIRMED: 3 segments]
+- Single talking head, face centred, dark hoodie, home/studio background. [CONFIRMED: 2 videos]
+- Resolution and aspect ratio differ between videos (3:2 and 16:9). Match the source.
 
 ## Cutting rhythm
-- Sparse jump cuts; a slight punch-in on some cuts. [TENTATIVE]
-- Clusters of cuts at 26.0-27.5, 48.0-48.1, 67.9-72.1 not fully reviewed.
+- Jump cuts that alternate tight and wide framing: head size steps up or down at the cut (video 1: 2.9 s, 18.1 s; video 2: 5.5 s, 6.8 s). [CONFIRMED: 2 videos]
+- Median shot 2.9 s (video 1), 3.7 s (video 2); 12-16 cuts/min.
 
-## Transitions
-- Card slide-in from right (0.3 s) and card expand to full frame (0.2 s). [CONFIRMED: 2 pairs]
-- Graphics fade in/out 0.1-0.2 s.
+## Captions: two variants seen, not yet known which to use when
+- Variant A (video 1): 1-3 words at a time, huge white condensed bold uppercase, soft glow, behind the subject's head; each word rises in, holds 0.4-0.6 s, blurs out in ~0.2 s. [TENTATIVE: one video]
+- Variant B (video 2): small lowercase monospace subtitles bottom centre, 1 line, key phrase in yellow italic. [TENTATIVE: one video]
+- Ask the user which variant fits the video being edited until more videos show a pattern.
 
-## Text
-- Captions are 1-3 words at a time, huge white condensed bold uppercase, with soft glow, placed at head height and BEHIND the subject (head overlaps the letters). [CONFIRMED]
-- Each caption rises in, holds 0.4-0.6 s, blurs and fades out in ~0.2 s. [CONFIRMED]
-- Brand mention: logo + wordmark at top for ~1.4 s. [TENTATIVE]
-
-## Graphics
-- Globe, coin, button UI on light-grey; phone-UI mockup pops in small at lower right over the speaker. [CONFIRMED]
+## Emphasis moves
+- Blur-focus: footage blurs heavily for ~1.3 s while 3 words appear large mid-frame in bold italic, one at a time; back to sharp footage on a hard cut (video 2, 22.1-23.4 s). [TENTATIVE]
+- Inset image over blurred footage (grid of 4 portraits, video 2, 21.0-21.3 s). [TENTATIVE]
+- Split layout: speaker as rounded card on the right, graphic on the left; card slides in 0.3 s, expands 0.2 s (video 1). [TENTATIVE]
+- Logo + wordmark at top for ~1.4 s on a brand mention (video 1). [TENTATIVE]
+- Small phone-UI mockup pops in lower right over the speaker (video 1). [TENTATIVE]
 
 ## Audio
-- Continuous bed (measured). Not analysed further.
+- Continuous bed (measured, video 1). Not analysed further.
 
 ## NOT reviewed at 0.1 s
-66.8-72.5 s cut cluster; the rest of the video was reviewed only at cut detection level. The many entries in data/joshua_cuts.json soft_or_motion_bursts_s are mostly caption animation.
+Video 1: 66.8-72.5 s cluster. Video 2: all cuts after 24 s (47 s window generated, not viewed). Many entries in the data files' soft_or_motion_bursts_s are caption animation.
