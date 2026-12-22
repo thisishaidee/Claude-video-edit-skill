@@ -11,3 +11,6 @@ CONFIRMED = seen 3+ times or in 2+ videos; everything else is TENTATIVE.
 - **B&W with scanlines** for flashbacks. Source: Romeo v1 26.5-37 s. [TENTATIVE]
 - **Shaky motion-blurred B-roll** under continuing subtitles. Source: Riri v2 5.7-9.7. [TENTATIVE]
 - **Format varies per video** (24/30/60 fps; 3:2, 4:3, 16:9). Match the source file. [CONFIRMED]
+- **Voice leads, picture proves**: each spoken noun, number, place or result gets its matching visual at that moment. Source: Playbook Creative sushi case study. [TENTATIVE: one video]
+- **Presenter for opinion, boards for facts**: the presenter carries trust and the lesson, full frame boards carry numbers and proof. Source: Playbook Creative. [TENTATIVE: one video]
+- **Case story order**: client, place, strength, problem, proof, date, team, insight, system, result, lesson. Source: Playbook Creative. [TENTATIVE: one video]

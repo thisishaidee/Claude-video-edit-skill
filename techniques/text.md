@@ -14,3 +14,6 @@ CONFIRMED = seen 3+ times or in 2+ videos; everything else is TENTATIVE.
 - **Translucent prompt box** holding a quoted question. Source: Riri v1. [TENTATIVE]
 - **Small corner caption for asides**. Source: Romeo v1. [TENTATIVE]
 - **Icon + small label** on white graphic scenes. Source: Benson v1. [TENTATIVE]
+- **Fact board keyword**: a small setup line with one large keyword and generous white space, one idea per board. Source: Playbook Creative sushi case study. [TENTATIVE: one video]
+- **Fixed layout, one word swap**: the board layout stays still while one keyword changes in rhythm with the voice, for example PROMOTED NEW, SPECIAL, OFFERS. Source: Playbook Creative. [TENTATIVE: one video]
+- **Captions in negative space**: small exact captions build phrase by phrase in the dark space beside the presenter, with no pill or panel behind them. Source: Playbook Creative. [TENTATIVE: one video]

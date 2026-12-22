@@ -10,7 +10,7 @@ description: Edit raw footage for AI agents. Talking-head videos use the standal
 - **Anything else** (explainers, promos, screen walkthroughs, graphic-heavy edits) -> build from `techniques/` using the blending rules below.
 
 ## 2. House style
-`styles/house-style.md` is the user's own look. It is not defined yet. Until it is, ask the user for the colours and fonts of the video, or use plain defaults (hard cuts, small lowercase subtitles) and say they are provisional. When it exists, it overrides borrowed colours, fonts and timing.
+`styles/house-style.md` is the user's own look. It is not fully defined yet, but it now holds provisional direction from the Playbook Creative reference: voice leads, picture proves, presenter carries opinion, boards carry facts, exact captions sit in negative space, and colour roles stay locked. Still ask the user for colours and fonts per video. When the house style is fully defined, it overrides borrowed colours, fonts and timing.
 
 ## 3. Blending rules (non-talking-head videos)
 - Pick 2-4 techniques that fit the moments in the footage, from at least two different references.
@@ -19,6 +19,7 @@ description: Edit raw footage for AI agents. Talking-head videos use the standal
   - Romeo: big/small word pairs + shrinking or sliding cards + brand-colour flat backgrounds + headline beside a phone mockup.
   - Riri: hard cuts only + lowercase bottom subtitles + brand-colour full-frame inserts + corner watermark.
   - Benson: word-by-word lowercase subtitles + light-leak flash between inserts and the presenter + cartoon/meme/website inserts.
+  - Playbook Creative: serif setup line + heavy keyword board + purple agency and red client colour roles + follower and view counters + logo connection line. Take the clarity system, not that exact surface.
 - Use an effect transition only to mark a change of scene or idea; hard cut otherwise.
 - Text is its own layer, timed to speech, not to cuts.
 
