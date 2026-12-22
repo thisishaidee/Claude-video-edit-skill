@@ -12,6 +12,8 @@ Status: NOT FULLY DEFINED YET. The user is still deciding their own style. The p
 - Counters move in the direction of the story: down to make a problem feel small, up to make a result feel large.
 - Lock colour roles before editing: brand colour, accent colour, proof colour.
 - Keep type lighter than the reference. Heavy keyword type everywhere is not the house style.
+- The user loves thin fonts, not thick ones. Even hero words stay thin or light. Emphasis comes from size, colour and spacing, not heavy weight.
+- No caption shadow or glow by default. Premium sound effects mean clean pop, tick and tock, not bell or whoosh, when she asks for premium effects.
 - Proof screenshots must be real and readable. Garbled or invented screenshot text fails the edit.
 
 When defined, record here: colour palette, fonts, caption look, pacing, signature moves, and any technique from `techniques/` that is always or never used.

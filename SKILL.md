@@ -10,7 +10,7 @@ description: Edit raw footage for AI agents. Talking-head videos use the standal
 - **Anything else** (explainers, promos, screen walkthroughs, graphic-heavy edits) -> build from `techniques/` using the blending rules below.
 
 ## 2. House style
-`styles/house-style.md` is the user's own look. It is not fully defined yet, but it now holds provisional direction from the Playbook Creative reference: voice leads, picture proves, presenter carries opinion, boards carry facts, exact captions sit in negative space, and colour roles stay locked. Still ask the user for colours and fonts per video. When the house style is fully defined, it overrides borrowed colours, fonts and timing.
+`styles/house-style.md` is the user's own look. It is not fully defined yet, but it now holds provisional direction from the Playbook Creative reference: voice leads, picture proves, presenter carries opinion, boards carry facts, exact captions sit in negative space, and colour roles stay locked. Still ask the user for colours and fonts per video. When the house style is fully defined, it overrides borrowed colours, fonts and timing. One rule is already firm: the user loves thin fonts, not thick ones, even for hero words. Borrowed heavy hero type must be adapted to thin or light weight, with size, colour and spacing carrying emphasis.
 
 ## 3. Blending rules (non-talking-head videos)
 - Pick 2-4 techniques that fit the moments in the footage, from at least two different references.
@@ -27,6 +27,7 @@ description: Edit raw footage for AI agents. Talking-head videos use the standal
 ## 4. Technical
 - Read the footage folder; list clips, duration, fps, resolution with `ffprobe`. Reference videos vary (24/30/60 fps, 3:2, 4:3, 16:9), so match the source and never retime footage to fit.
 - Apply CONFIRMED rules as given. Treat TENTATIVE rules as defaults and mention which were used.
+- Romeo Recut repo notes in `references/romeo.md` are stated method and script defaults, not observed film evidence. Use their measurements as testable defaults, keep evidence layers separate, and do not copy Recut code into this skill without a separate user decision and licence care.
 - Check the result with `scripts/make_strips.py` around every cut and transition before delivering.
 
 ## 5. Adding a creator or more videos
