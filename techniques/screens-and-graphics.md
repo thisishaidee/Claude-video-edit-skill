@@ -12,3 +12,6 @@ CONFIRMED = seen 3+ times or in 2+ videos; everything else is TENTATIVE.
 - **Website footage with sparkle particles building over ~2 s**. Source: Benson v1 31-33 s. [TENTATIVE]
 - **Saturated full-frame logo slide** with a short description. Source: Riri v2 43.0 s. [TENTATIVE]
 - **Cartoon avatar with expression swaps at the cut**. Source: Riri v1 1.5-7 s. [TENTATIVE]
+- **Counter with direction**: numbers count down to make a problem feel small and up to make a result feel large. Source: Playbook Creative sushi case study, 800 followers then 100,547 views. [TENTATIVE: one video]
+- **Logo connection line**: two real marks connect with one drawn line to show a partnership. Source: Playbook Creative. [TENTATIVE: one video]
+- **Panel footage grouped by job**: real clips sit in neat panels grouped as making, product and customer, instead of random B-roll. Source: Playbook Creative. [TENTATIVE: one video]
